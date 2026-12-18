@@ -20,14 +20,16 @@ pandora	8	factory-db-prod	1	/home/arty/mes-business-automation
 pandora	8	factory-db-prod	2	/home/arty/dotfiles	
 pandora	8	factory-db-prod	3	/home/arty/mes-business-automation	
 pandora	8	factory-db-prod	4	/home/arty/mes-business-automation	
-pandora	9	2cam-china	1	/home/arty/infra/2cam-infra	
+pandora	9	2cam-china	1	/home/arty/infra/2cam-infra	ssh 2cam-china
 pandora	9	2cam-china	2	/home/arty/2cam/device-integration-service	
 pandora	9	2cam-china	3	/home/arty/mes-business-automation	
 pandora	10	fb-dev	1	/home/arty/mes-business-automation	
 pandora	10	fb-dev	2	/home/arty/dotfiles	
 pandora	10	fb-dev	3	/home/arty/dotfiles	
-pandora	11	common	1	/home/arty	
-pandora	11	common	2	/home/arty/dotfiles	bash ./tmux/save.sh
+pandora	11	common	1	/home/arty/dotfiles	bash ./tmux/save.sh
+pandora	11	common	2	/home/arty/mes-business-automation/mes-swarm-infra	
 pandora	12	2cam-k8s	1	/home/arty/infra/2cam-infra	
 pandora	12	2cam-k8s	2	/home/arty/mes-business-automation	
-pandora	12	2cam-k8s	3	/home/arty/infra/2cam-infra	docker run --rm --pull=always -it -v /home/arty/infra/2cam-infra/ansible/files/2cam.ik8s1.pandora-ad.develop/dkp/config.yaml:/config.yml -v /home/arty/.ssh/:/tmp/.ssh/ -v /home/arty/infra/2cam-infra/dhctl-tmp:/tmp/dhctl registry.deckhouse.ru/deckhouse/ce/install:stable bash
+pandora	12	2cam-k8s	3	/home/arty/infra/2cam-infra	
+pandora	13	lb-commerce-prod	1	/home/arty/infra/2cam-infra	ssh outside3.p-on.prod
+pandora	13	lb-commerce-prod	2	/home/arty/mes-business-automation	ssh outside4.p-on.prod
