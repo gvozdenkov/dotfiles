@@ -1,6 +1,6 @@
 pandora	1	ilb-prod	1	/home/arty/mes-business-automation	ssh ilb1.pandora.pri
 pandora	1	ilb-prod	2	/home/arty/infra/loadbalancers-infra	
-pandora	1	ilb-prod	3	/home/arty/infra/loadbalancers-infra	ssh ilb2.pandora.pri
+pandora	1	ilb-prod	3	/home/arty/infra/infra-ik8s1	
 pandora	1	ilb-prod	4	/home/arty/ansible/ansible-firewall	
 pandora	2	ilb-dev	1	/home/arty/mes-business-automation	ssh ilb1.pandora-ad.develop
 pandora	2	ilb-dev	2	/home/arty/mes-business-automation	ssh ilb2.pandora-ad.develop
@@ -8,30 +8,32 @@ pandora	2	ilb-dev	3	/home/arty/mes-business-automation
 pandora	3	mes-prod-swarm	1	/home/arty/mes-business-automation	ssh mes1-n1.pandora.pri
 pandora	3	mes-prod-swarm	2	/home/arty/mes-business-automation	
 pandora	3	mes-prod-swarm	3	/home/arty/mes-business-automation	
-pandora	4	it-internal-swarm	1	/home/arty/mes-business-automation	ssh docker1-n1.pandora.pri
+pandora	4	it-internal-swarm	1	/home/arty/mes-business-automation	
 pandora	4	it-internal-swarm	2	/home/arty/mes-business-automation	
 pandora	4	it-internal-swarm	3	/home/arty/mes-business-automation	
 pandora	5	mes-dev-swarm	1	/home/arty/mes-business-automation	ssh mes-swarm1.pandora-ad.develop
 pandora	5	mes-dev-swarm	2	/home/arty/mes-business-automation	
 pandora	5	mes-dev-swarm	3	/home/arty/mes-business-automation	
-pandora	6	mes-old-prod	1	/home/arty/mes-business-automation	ssh factory-node1.pandora.pri
-pandora	7	mes-old-dev	1	/home/arty/mes-business-automation	ssh mes-node1.pandora-ad.develop
+pandora	6	mes-old-prod	1	/home/arty/dotfiles	bash ./tmux/save.sh
+pandora	6	mes-old-prod	2	/home/arty/mes-business-automation	
+pandora	6	mes-old-prod	3	/home/arty/mes-business-automation	
+pandora	7	mes-old-dev	1	/home/arty/mes-business-automation	
 pandora	8	factory-db-prod	1	/home/arty/mes-business-automation	
 pandora	8	factory-db-prod	2	/home/arty/dotfiles	
 pandora	8	factory-db-prod	3	/home/arty/mes-business-automation	
 pandora	8	factory-db-prod	4	/home/arty/mes-business-automation	
-pandora	9	2cam-china	1	/home/arty/infra/2cam-infra	ssh 2cam-china
+pandora	9	2cam-china	1	/home/arty/infra/2cam-infra	
 pandora	9	2cam-china	2	/home/arty/2cam/device-integration-service	
-pandora	9	2cam-china	3	/home/arty/mes-business-automation	
+pandora	9	2cam-china	3	/home/arty/mes-business-automation	vim /home/arty/.ssh/config
 pandora	10	fb-dev	1	/home/arty/mes-business-automation	
 pandora	10	fb-dev	2	/home/arty/dotfiles	
 pandora	10	fb-dev	3	/home/arty/dotfiles	
-pandora	11	common	1	/home/arty	
-pandora	11	common	2	/home/arty/mes-business-automation/mes-swarm-infra	
+pandora	11	common	1	/home/arty/mes-business-automation	
+pandora	11	common	2	/home/arty/mes-business-automation/traceability-infra	
 pandora	12	2cam-k8s	1	/home/arty/2cam/2cam-infra-dev	
 pandora	12	2cam-k8s	2	/home/arty/mes-business-automation	
 pandora	12	2cam-k8s	3	/home/arty/infra/2cam-infra	
 pandora	13	lb-commerce-prod	1	/home/arty/infra/2cam-infra	ssh outside3.p-on.prod
 pandora	13	lb-commerce-prod	2	/home/arty/mes-business-automation	ssh outside4.p-on.prod
 pandora	14	comm-swarm-dev	1	/home/arty/mes-business-automation	ssh -o PasswordAuthentication=yes -o PubkeyAuthentication=no agvozdenkov-adm@clstr01-node01.pandora.develop
-pandora	14	comm-swarm-dev	2	/home/arty/dotfiles	bash ./tmux/save.sh
+pandora	14	comm-swarm-dev	2	/home/arty/dotfiles	
